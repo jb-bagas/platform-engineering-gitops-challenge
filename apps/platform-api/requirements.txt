@@ -1,2 +1,5 @@
 flask==3.0.3
 gunicorn==22.0.0
+psycopg[binary]==3.2.3
+redis==5.2.1
+async-timeout==4.0.3
