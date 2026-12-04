@@ -80,8 +80,8 @@ Daily reflections live in [`docs/`](docs/).
 ## ✅ Daily Progress
 
 - [x] **Day 1** — Mono-repo setup, branching strategy, reflection
-- [ ] **Day 2** — Docker fundamentals & multi-stage builds -  — Multi-stage + distroless cut image 1.13 GB → ___ MB; now non-root, no shell ([benchmarks](docs/day-02-benchmarks.md))
-- [ ] **Day 3** — Docker Compose local stack
+- [x] **Day 2** — Docker fundamentals & multi-stage builds — Multi-stage + distroless cut image 1.13 GB → ___ MB; now non-root, no shell ([benchmarks](docs/day-02-benchmarks.md))
+- [x] **Day 3** — Docker Compose local stack  — Compose stack (api + Postgres + Redis) with health-gated startup; `depends_on` alone proven insufficient
 - [ ] **Day 4** — Kubernetes cluster setup
 - [ ] **Day 5** — Deployments, Services, Namespaces
 - [ ] … *(continue through Day 30)*
