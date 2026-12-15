@@ -30,3 +30,7 @@ bridge can reach them by accident.
 ## Tomorrow
 Kubernetes cluster setup — moving from one Compose file to the primitives that
 Compose is quietly hiding.
+
+## Continuity
+Paused 5–15 Dec. Resumed 16 Dec for Day 4. Day 3's psycopg fix was verified
+before pausing. Calendar shifted +12 days; end date now 11 Jan 2027.

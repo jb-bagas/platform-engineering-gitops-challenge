@@ -79,10 +79,13 @@ Daily reflections live in [`docs/`](docs/).
 
 ## ✅ Daily Progress
 
+> **Status:** Day 3 of 30 complete · **Paused:** 5–15 Dec · **Resumed:** 16 Dec
+> Calendar shifted +12 days — Days 4–30 now run 16 Dec 2026 → 11 Jan 2027
+
 - [x] **Day 1** — Mono-repo setup, branching strategy, reflection
 - [x] **Day 2** — Docker fundamentals & multi-stage builds — Multi-stage + distroless cut image 1.13 GB → ___ MB; now non-root, no shell ([benchmarks](docs/day-02-benchmarks.md))
 - [x] **Day 3** — Docker Compose local stack  — Compose stack (api + Postgres + Redis) with health-gated startup; `depends_on` alone proven insufficient
-- [ ] **Day 4** — Kubernetes cluster setup
+- [ ] **Day 4** — Kubernetes cluster setup with kind *(starts 16 Dec)*
 - [ ] **Day 5** — Deployments, Services, Namespaces
 - [ ] … *(continue through Day 30)*
 
